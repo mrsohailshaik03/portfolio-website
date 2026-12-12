@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
-
 :root {
   --header-height: 3rem;
 
@@ -390,6 +388,7 @@ img {
 
 .about-img {
   width: 200px;
+  height: auto;
   border: 0.5rem;
   justify-self: center;
   align-items: center;
@@ -430,7 +429,19 @@ img {
 
 .about-buttons {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
+  gap: 1rem;
+}
+
+.button-outline {
+  background-color: transparent;
+  color: var(--first-color);
+  box-shadow: inset 0 0 0 2px var(--first-color);
+}
+
+.button-outline:hover {
+  color: #fff;
 }
 
 /* skills  */
@@ -710,6 +721,7 @@ img {
 
 .portfolio-img {
   width: 265px;
+  height: auto;
   border-radius: 0.5rem;
   justify-self: center;
 }
@@ -780,6 +792,7 @@ img {
 
 .project-img {
   width: 232px;
+  height: auto;
   justify-self: center;
 }
 

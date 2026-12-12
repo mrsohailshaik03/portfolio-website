@@ -8,9 +8,22 @@
       name="description"
       content="S Sohail, Java Developer Trainee at mKonnekt. Java full-stack developer working with Spring Boot, REST APIs, React.js and MySQL."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="stylesheet" href="Libraries/swiper-bundle.min.css" />
     <link rel="stylesheet" href="Css/style.css" />
-    <link rel="icon" type="image/png" href="./Assets/skype.png" />
+    <link rel="icon" type="image/png" href="./Assets/favicon.png" />
+    <link rel="preload" as="image" href="Assets/hero.webp" />
   </head>
   <body>
     <!-- header  -->
@@ -118,7 +131,7 @@
                     class="home-blob-img"
                     x="-15"
                     y="-5"
-                    href="Assets/Icons/Remove background project.png"
+                    href="Assets/hero.webp"
                   />
                 </g>
               </svg>
@@ -153,7 +166,14 @@
         <span class="section-subtitle">My Introduction</span>
 
         <div class="about-container container grid">
-          <img src="Assets/Icons/aboutimg.png" alt="" class="about-img" />
+          <img
+            src="Assets/about.webp"
+            alt="Developer workspace illustration"
+            class="about-img"
+            width="720"
+            height="405"
+            loading="lazy"
+          />
 
           <div class="about-data">
             <p class="about-description">
@@ -193,13 +213,21 @@
 
             <div class="about-buttons">
               <a
-                download="Sohail_Resume.pdf"
+                download="S_Sohail_Resume_Dec2026.pdf"
                 href="./Assets/Sohail_S_Resume.pdf"
                 class="button button-flex"
               >
                 Download Resume<i
                   class="fa-solid fa-file-arrow-down button-icon"
                 ></i>
+              </a>
+              <a
+                href="./Assets/Sohail_S_Resume.pdf"
+                target="_blank"
+                rel="noopener"
+                class="button button-flex button-outline"
+              >
+                View Resume<i class="fa-solid fa-eye button-icon"></i>
               </a>
             </div>
           </div>
@@ -686,7 +714,14 @@
           <div class="swiper-wrapper">
             <!-- project1  -->
             <div class="portfolio-content grid swiper-slide">
-              <img src="Assets/pic_project.png" alt="" class="portfolio-img" />
+              <img
+                src="Assets/project-wanderlust.webp"
+                alt="Wanderlust hotel rental site"
+                class="portfolio-img"
+                width="700"
+                height="435"
+                loading="lazy"
+              />
 
               <div class="portfolio-data">
                 <h3 class="portfolio-title">Wanderlust: Hotel Rental Site</h3>
@@ -707,7 +742,14 @@
             </div>
             <!-- project2  -->
             <div class="portfolio-content grid swiper-slide">
-              <img src="Assets/portfolio.png" alt="" class="portfolio-img" />
+              <img
+                src="Assets/project-portfolio.webp"
+                alt="Portfolio website"
+                class="portfolio-img"
+                width="700"
+                height="394"
+                loading="lazy"
+              />
 
               <div class="portfolio-data">
                 <h3 class="portfolio-title">Portfolio Website</h3>
@@ -726,7 +768,14 @@
             </div>
             <!-- project3  -->
             <div class="portfolio-content grid swiper-slide">
-              <img src="Assets/smartfarm.png" alt="" class="portfolio-img" />
+              <img
+                src="Assets/project-smartfarm.webp"
+                alt="SmartFarm AI Assistant"
+                class="portfolio-img"
+                width="700"
+                height="385"
+                loading="lazy"
+              />
 
               <div class="portfolio-data">
                 <h3 class="portfolio-title">SmartFarm AI Assistant</h3>
@@ -773,7 +822,14 @@
                 ></i>
               </a>
             </div>
-            <img src="Assets/Icons/contactme.png" alt="" class="project-img" />
+            <img
+              src="Assets/contact.webp"
+              alt=""
+              class="project-img"
+              width="480"
+              height="480"
+              loading="lazy"
+            />
           </div>
         </div>
       </section>
@@ -876,10 +932,6 @@
       <i class="fa-solid fa-arrow-up scroll-up-icon"></i>
     </a>
     <script src="Libraries/swiper-bundle.min.js"></script>
-    <script
-      src="https://kit.fontawesome.com/9b634c15bd.js"
-      crossorigin="anonymous"
-    ></script>
     <script src="script.js"></script>
   </body>
 </html>
