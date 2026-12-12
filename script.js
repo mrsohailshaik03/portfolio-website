@@ -77,16 +77,16 @@ function scrollActive() {
   sections.forEach((current) => {
     const sectionHeight = current.offsetHeight;
     const sectionTop = current.offsetTop - 50;
-    sectionId = current.getAttribute("id");
+    const sectionId = current.getAttribute("id");
+    const link = document.querySelector(
+      ".nav-menu a[href*=" + sectionId + "]"
+    );
+    if (!link) return;
 
     if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-      document
-        .querySelector(".nav-menu a[href*=" + sectionId + "]")
-        .classList.add("active-link");
+      link.classList.add("active-link");
     } else {
-      document
-        .querySelector(".nav-menu a[href*=" + sectionId + "]")
-        .classList.remove("active-link");
+      link.classList.remove("active-link");
     }
   });
 }
@@ -159,22 +159,5 @@ let swiperPortfolio = new Swiper(".portfolio-container", {
   pagination: {
     el: ".swiper-pagination",
     clickable: true,
-  },
-});
-
-let swiperTestimonial = new Swiper(".testimonial-container", {
-  cssMode: true,
-  loop: true,
-  spaceBetween: 48,
-
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
-  },
-
-  breakpoints: {
-    568: {
-      slidesPerView: 2,
-    },
   },
 });

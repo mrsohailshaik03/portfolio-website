@@ -455,6 +455,77 @@ img {
   background-color: var(--first-color-alt);
 }
 
+.skills-groups {
+  gap: 1.5rem;
+}
+
+.skills-group-title {
+  font-size: var(--normal-font-size);
+  font-weight: var(--font-semi-bold);
+  color: var(--first-color);
+  margin-bottom: var(--margin-bottom-0-75);
+}
+
+/* experience  */
+.experience-container {
+  gap: 1.5rem;
+}
+
+.experience-card {
+  background-color: var(--container-color);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.experience-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.experience-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem 1rem;
+  margin-bottom: var(--margin-bottom-0-1);
+}
+
+.experience-role {
+  font-size: var(--h3-font-size);
+  color: var(--title-color);
+}
+
+.experience-company {
+  font-size: var(--small-font-size);
+  color: var(--first-color);
+  font-weight: var(--font-medium);
+}
+
+.experience-date {
+  font-size: var(--smaller-font-size);
+  color: var(--text-color-light);
+  white-space: nowrap;
+}
+
+.experience-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.experience-list li {
+  font-size: var(--small-font-size);
+  color: var(--text-color);
+  line-height: 1.6;
+  margin-bottom: var(--margin-bottom-0-5);
+}
+
+.experience-list b {
+  color: var(--title-color);
+  font-weight: var(--font-medium);
+}
+
 /* qualifi  */
 
 .qualification-tabs {
@@ -1073,6 +1144,15 @@ img {
   .services-container {
     grid-template-columns: repeat(3, 218px);
     justify-content: center;
+  }
+
+  .skills-groups {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 3rem;
+  }
+
+  .experience-card {
+    padding: 2rem 2.5rem;
   }
 
   .services-icon {
