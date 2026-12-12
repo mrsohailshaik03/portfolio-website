@@ -431,17 +431,49 @@ img {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 1rem;
+  gap: 0.75rem;
 }
 
-.button-outline {
+.about-buttons .button {
+  gap: 0.5rem;
+  padding: 0.75rem 1.4rem;
+  border-radius: 999px;
+  font-size: var(--small-font-size);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px -6px hsla(var(--hue-color), 69%, 61%, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.about-buttons .button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px -6px hsla(var(--hue-color), 69%, 61%, 0.75);
+}
+
+.about-buttons .button-icon {
+  font-size: 0.95rem;
+  margin-left: 0;
+}
+
+.about-buttons .button-outline {
   background-color: transparent;
   color: var(--first-color);
-  box-shadow: inset 0 0 0 2px var(--first-color);
+  box-shadow: inset 0 0 0 1.5px var(--first-color);
 }
 
-.button-outline:hover {
+@media screen and (max-width: 567px) {
+  .about-buttons .button {
+    flex: 1 1 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+}
+
+.about-buttons .button-outline:hover {
+  background-color: var(--first-color);
   color: #fff;
+  box-shadow: 0 10px 22px -6px hsla(var(--hue-color), 69%, 61%, 0.75);
 }
 
 /* skills  */
